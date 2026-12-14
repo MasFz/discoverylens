@@ -133,6 +133,14 @@ Everything else is deterministic:
 
 ## Reflections & Evaluation
 
+### Time Invested
+
+Approximately 18 hours of active work, spread across several days alongside my professional commitments.
+
+This includes problem framing, architectural design, AI-assisted development, evaluation, regression analysis, documentation, technical review, and preparation of the demo video.
+
+AI coding assistants were used extensively throughout the project, as encouraged by the challenge.
+
 **How quality is measured.** Two synthetic companies with hand-written ground
 truth:
 - Teravale, used for development;
