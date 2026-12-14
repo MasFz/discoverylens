@@ -1,0 +1,22 @@
+DISCOVERY INTERVIEW - PROCUREMENT ANALYST
+Company: Lumen Freight Distribution (fictional)
+Interviewee: Marcus Lindgren, Procurement Analyst
+Date: 5 November 2026
+
+Q: What is the main issue in procurement?
+A: Invoice-to-PO mismatches. A supplier invoice comes in, and one or more lines don't match the purchase order on price or quantity. Somebody has to review it before it can be paid.
+
+Q: How common is that?
+A: Roughly 12% of supplier invoices have a mismatch. That's the number I usually quote.
+
+Q: Can you give me a specific month?
+A: In October 2026, across all suppliers, about 700 supplier invoices had at least one line that did not match the PO. It was a bad month.
+
+Q: How long does one take to resolve?
+A: Each mismatched invoice takes about 25 minutes to review and resolve, sometimes more if we need the warehouse to recount.
+
+Q: Who does that?
+A: Me and one colleague, plus accounts payable when it comes to holding payment.
+
+Q: What would help?
+A: A clear tolerance rule. Half of these are cents of difference on price and we still review them by hand.

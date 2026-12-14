@@ -1,0 +1,20 @@
+DISCOVERY INTERVIEW - ACCOUNTS RECEIVABLE SPECIALIST
+Company: Teravale Industrial (fictional)
+Interviewee: Tomas Reyes, AR Specialist
+Date: 15 October 2026
+Notes taken live, lightly edited
+
+Q: Walk me through a normal morning.
+A: First thing I download the bank file and start on cash application. For each line I look at the remittance info, find the customer, find the invoice or invoices, and post the receipt in the ERP. Matching remittances is basically my whole morning, sometimes the whole day.
+
+Q: Is any of it automated?
+A: No. The ERP has no auto-match turned on. Most payments do have an invoice number in the reference field, so in theory a system could match those. The ones without a reference are the painful ones.
+
+Q: How long does one payment take?
+A: Depends. A clean one is a few minutes. The ones with no reference can take 20 minutes or more, especially if the customer paid several invoices in one go. We did a time study in September where we logged a sample, so that's probably more reliable than my guess.
+
+Q: How many payments do you handle?
+A: Last year, in 2025, we processed roughly 14,000 payments. It feels like more this year but I haven't counted.
+
+Q: What would make your life easier?
+A: Not having to type invoice numbers that are already sitting in the bank file. And fewer emails asking me where a payment is.

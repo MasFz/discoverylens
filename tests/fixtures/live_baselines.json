@@ -1,0 +1,1184 @@
+{
+ "_note": "Extracted from live baseline run results (synthetic Teravale scenario). Each case holds the opportunity's verified metrics with the consolidated context the model produced, the sizing roles it proposed (baseline 2 only; baseline 1 did not persist them), and the source quote of text metrics so tests can re-derive code-owned metadata such as stated bounds.",
+ "cases": {
+  "baseline1_O03": {
+   "title": "Reduce supplier exception handling through process and system integration",
+   "status": "NEEDS_INFORMATION",
+   "impact_hours": null,
+   "proposed_roles": [],
+   "metrics": [
+    {
+     "metric": {
+      "id": "M036",
+      "evidence_id": "E060",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 260.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "supplier exceptions",
+      "period_reference": "September 2026",
+      "scope": "both plants",
+      "process": "handling supplier exceptions",
+      "population": "supplier exceptions",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": "In September 2026, across both plants, we had approximately 260 supplier exceptions.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M037",
+      "evidence_id": "E062",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 45.0,
+      "precision": "approximate",
+      "measure": "effort_time",
+      "unit": "minutes per supplier exception",
+      "period_reference": null,
+      "scope": null,
+      "process": "handling supplier exceptions",
+      "population": "supplier exception",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": "Each one takes about 45 minutes of buyer time to sort out, between emails, checking the PO and updating receiving.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M039",
+      "evidence_id": "E074",
+      "document_id": "D07",
+      "label": "REPORTED",
+      "value": 3.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "exceptions per working day",
+      "period_reference": null,
+      "scope": "Plant 1",
+      "process": "handling supplier delivery exceptions",
+      "population": "exceptions",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": "Plant 1 typically handles about 3 exceptions per working day.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M040",
+      "evidence_id": "E081",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 112.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "non-empty data rows in sheet 'Exceptions'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "row_count"
+    },
+    {
+     "metric": {
+      "id": "M041",
+      "evidence_id": "E082",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 64.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "Plant 1",
+      "process": "supplier exceptions",
+      "population": "rows where Plant = 'Plant 1'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M042",
+      "evidence_id": "E083",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 48.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "Plant 2",
+      "process": "supplier exceptions",
+      "population": "rows where Plant = 'Plant 2'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M043",
+      "evidence_id": "E084",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 40.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "rows where Type = 'Late delivery'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M044",
+      "evidence_id": "E085",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 50.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "rows where Type = 'Quantity mismatch'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M045",
+      "evidence_id": "E086",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 22.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "rows where Type = 'Wrong part number'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M046",
+      "evidence_id": "E087",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 112.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "non-empty numeric values in column 'Resolution Days'",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "non_empty_count"
+    },
+    {
+     "metric": {
+      "id": "M047",
+      "evidence_id": "E088",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 364.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "Resolution Days",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "sum"
+    },
+    {
+     "metric": {
+      "id": "M048",
+      "evidence_id": "E089",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 3.25,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "Resolution Days",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "mean"
+    },
+    {
+     "metric": {
+      "id": "M049",
+      "evidence_id": "E090",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 1.0,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "Resolution Days",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "min"
+    },
+    {
+     "metric": {
+      "id": "M050",
+      "evidence_id": "E091",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 7.0,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "Resolution Days",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": null,
+     "fact_kind": "max"
+    },
+    {
+     "metric": {
+      "id": "M038",
+      "evidence_id": "E064",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 16.0,
+      "precision": "approximate",
+      "measure": "effort_time",
+      "unit": "hours per planner per month-end",
+      "period_reference": "month-end",
+      "scope": null,
+      "process": "month-end inventory reconciliation",
+      "population": "planners",
+      "denominator": null,
+      "inferred_dimensions": []
+     },
+     "quote": "Two planners each spend about 16 hours at month-end reconciling the ERP stock figures against the warehouse counts.",
+     "fact_kind": null
+    }
+   ]
+  },
+  "baseline2_O01": {
+   "title": "Automate customer payment matching and cash application",
+   "status": "SIZED",
+   "impact_hours": 383.3333333333333,
+   "proposed_roles": [
+    [
+     "M006",
+     "MONTHLY_VOLUME"
+    ],
+    [
+     "M024",
+     "MINUTES_PER_ITEM"
+    ],
+    [
+     "M027",
+     "PEOPLE"
+    ],
+    [
+     "M028",
+     "HOURLY_RATE"
+    ]
+   ],
+   "metrics": [
+    {
+     "metric": {
+      "id": "M001",
+      "evidence_id": "E005",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 3450.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "customer payment receipts",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "row_count"
+    },
+    {
+     "metric": {
+      "id": "M006",
+      "evidence_id": "E010",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 1150.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows per calendar month",
+      "period_reference": "2026-07 to 2026-09",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "customer payment receipts",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "mean"
+     },
+     "quote": null,
+     "fact_kind": "mean_rows_per_month"
+    },
+    {
+     "metric": {
+      "id": "M009",
+      "evidence_id": "E013",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 105.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "cells",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "empty reference cells",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "missing_count"
+    },
+    {
+     "metric": {
+      "id": "M010",
+      "evidence_id": "E014",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 2285.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "reference values shaped like invoice references",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M011",
+      "evidence_id": "E015",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 406.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "reference values containing two invoice references",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M012",
+      "evidence_id": "E016",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 122.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "reference values marked BALANCE",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M013",
+      "evidence_id": "E017",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 120.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "reference values marked ACCOUNT SETTLEMENT",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M014",
+      "evidence_id": "E018",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 115.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "Q3 2026",
+      "scope": null,
+      "process": "customer payment receipts",
+      "population": "reference values marked REMITTANCE TO FOLLOW",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M015",
+      "evidence_id": "E019",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 200.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "time study sample rows",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "row_count"
+    },
+    {
+     "metric": {
+      "id": "M019",
+      "evidence_id": "E023",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 54.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "time study rows where reference is not present",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M020",
+      "evidence_id": "E024",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 146.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "time study rows where reference is present",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M021",
+      "evidence_id": "E025",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 6.5,
+      "precision": "exact",
+      "measure": "effort_time",
+      "unit": "minutes",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "receipt handling time",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "mean"
+     },
+     "quote": null,
+     "fact_kind": "mean"
+    },
+    {
+     "metric": {
+      "id": "M022",
+      "evidence_id": "E026",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 3.0,
+      "precision": "exact",
+      "measure": "effort_time",
+      "unit": "minutes",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "receipt handling time",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "min"
+     },
+     "quote": null,
+     "fact_kind": "min"
+    },
+    {
+     "metric": {
+      "id": "M023",
+      "evidence_id": "E027",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 22.0,
+      "precision": "exact",
+      "measure": "effort_time",
+      "unit": "minutes",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "receipt handling time",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "max"
+     },
+     "quote": null,
+     "fact_kind": "max"
+    },
+    {
+     "metric": {
+      "id": "M024",
+      "evidence_id": "E030",
+      "document_id": "D02",
+      "label": "REPORTED",
+      "value": 20.0,
+      "precision": "approximate",
+      "measure": "effort_time",
+      "unit": "minutes per payment",
+      "period_reference": null,
+      "scope": null,
+      "process": "cash application",
+      "population": "payments with no reference",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "The ones with no reference can take 20 minutes or more, especially if the customer paid several invoices in one go.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M025",
+      "evidence_id": "E033",
+      "document_id": "D02",
+      "label": "REPORTED",
+      "value": 14000.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "payments",
+      "period_reference": "2025",
+      "scope": null,
+      "process": "cash application",
+      "population": "payments processed",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Last year, in 2025, we processed roughly 14,000 payments.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M026",
+      "evidence_id": "E037",
+      "document_id": "D03",
+      "label": "REPORTED",
+      "value": 1200.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "customer payments per month",
+      "period_reference": "Q3",
+      "scope": null,
+      "process": "payment reconciliation",
+      "population": "customer payments",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "In Q3 we were running at around 1,200 customer payments a month.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M027",
+      "evidence_id": "E038",
+      "document_id": "D03",
+      "label": "REPORTED",
+      "value": 3.0,
+      "precision": "exact",
+      "measure": "headcount",
+      "unit": "people",
+      "period_reference": null,
+      "scope": "accounts receivable team",
+      "process": "payment reconciliation",
+      "population": "accounts receivable team members doing the work",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Three people, although one of them also covers supplier statements part of the time.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M028",
+      "evidence_id": "E039",
+      "document_id": "D03",
+      "label": "REPORTED",
+      "value": 48.0,
+      "precision": "approximate",
+      "measure": "currency_rate",
+      "unit": "USD per hour",
+      "period_reference": "this year's budget",
+      "scope": null,
+      "process": "accounts receivable work",
+      "population": "fully loaded AR cost",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "For planning purposes we use a fully loaded AR cost of about $48 per hour.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M017",
+      "evidence_id": "E021",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 200.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "receipt IDs",
+      "period_reference": "September 2026",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "non-empty values in column 'Receipt ID'",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M018",
+      "evidence_id": "E022",
+      "document_id": "D01",
+      "label": "OBSERVED",
+      "value": 200.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "2026-09",
+      "scope": null,
+      "process": "receipt handling time study",
+      "population": "rows with Value Date in 2026-09",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "month_count"
+    }
+   ]
+  },
+  "baseline2_O02": {
+   "title": "Reduce manual supplier exception handling",
+   "status": "SIZED",
+   "impact_hours": 195.0,
+   "proposed_roles": [
+    [
+     "M030",
+     "MONTHLY_VOLUME"
+    ],
+    [
+     "M031",
+     "MINUTES_PER_ITEM"
+    ]
+   ],
+   "metrics": [
+    {
+     "metric": {
+      "id": "M030",
+      "evidence_id": "E052",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 260.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "exceptions",
+      "period_reference": "September 2026",
+      "scope": "both plants",
+      "process": "supplier exception handling",
+      "population": "supplier exceptions",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "In September 2026, across both plants, we had approximately 260 supplier exceptions.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M031",
+      "evidence_id": "E053",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 45.0,
+      "precision": "approximate",
+      "measure": "effort_time",
+      "unit": "minutes per exception",
+      "period_reference": null,
+      "scope": null,
+      "process": "supplier exception handling",
+      "population": "buyer time spent sorting out each supplier exception",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Each one takes about 45 minutes of buyer time to sort out, between emails, checking the PO and updating receiving.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M034",
+      "evidence_id": "E064",
+      "document_id": "D07",
+      "label": "REPORTED",
+      "value": 3.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "exceptions per working day",
+      "period_reference": null,
+      "scope": "Plant 1",
+      "process": "handling supplier delivery exceptions",
+      "population": "supplier exceptions",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Plant 1 typically handles about 3 exceptions per working day.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M035",
+      "evidence_id": "E071",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 112.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "row_count"
+    },
+    {
+     "metric": {
+      "id": "M036",
+      "evidence_id": "E072",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 64.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows for Plant 1",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M037",
+      "evidence_id": "E073",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 48.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows for Plant 2",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M038",
+      "evidence_id": "E074",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 40.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows where type is late delivery",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M039",
+      "evidence_id": "E075",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 50.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows where type is quantity mismatch",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M040",
+      "evidence_id": "E076",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 22.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows where type is wrong part number",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "category_count"
+    },
+    {
+     "metric": {
+      "id": "M041",
+      "evidence_id": "E077",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 112.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "rows",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "supplier exceptions log rows with PO number",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "value_pattern"
+    },
+    {
+     "metric": {
+      "id": "M042",
+      "evidence_id": "E078",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 112.0,
+      "precision": "exact",
+      "measure": "count",
+      "unit": "values",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "resolution days values",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": "count"
+     },
+     "quote": null,
+     "fact_kind": "non_empty_count"
+    },
+    {
+     "metric": {
+      "id": "M043",
+      "evidence_id": "E079",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 3.25,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "resolution days",
+      "denominator": null,
+      "inferred_dimensions": [
+       "calendar days"
+      ],
+      "statistic": "mean"
+     },
+     "quote": null,
+     "fact_kind": "mean"
+    },
+    {
+     "metric": {
+      "id": "M044",
+      "evidence_id": "E080",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 1.0,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "resolution days",
+      "denominator": null,
+      "inferred_dimensions": [
+       "calendar days"
+      ],
+      "statistic": "min"
+     },
+     "quote": null,
+     "fact_kind": "min"
+    },
+    {
+     "metric": {
+      "id": "M045",
+      "evidence_id": "E081",
+      "document_id": "D08",
+      "label": "OBSERVED",
+      "value": 7.0,
+      "precision": "exact",
+      "measure": "elapsed_time",
+      "unit": "days",
+      "period_reference": "September 2026",
+      "scope": "Plant 1 and Plant 2",
+      "process": "supplier exceptions",
+      "population": "resolution days",
+      "denominator": null,
+      "inferred_dimensions": [
+       "calendar days"
+      ],
+      "statistic": "max"
+     },
+     "quote": null,
+     "fact_kind": "max"
+    }
+   ]
+  },
+  "baseline2_O03": {
+   "title": "Standardize and integrate employee onboarding access requests",
+   "status": "NEEDS_INFORMATION",
+   "impact_hours": null,
+   "proposed_roles": [],
+   "metrics": [
+    {
+     "metric": {
+      "id": "M029",
+      "evidence_id": "E046",
+      "document_id": "D04",
+      "label": "REPORTED",
+      "value": 400.0,
+      "precision": "approximate",
+      "measure": "count",
+      "unit": "employees",
+      "period_reference": "this year",
+      "scope": "both plants",
+      "process": "workforce size",
+      "population": "employees",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "We are about 400 employees across both plants,",
+     "fact_kind": null
+    }
+   ]
+  },
+  "baseline2_O04": {
+   "title": "Reduce manual month-end inventory reconciliation",
+   "status": "SIZED",
+   "impact_hours": 32.0,
+   "proposed_roles": [
+    [
+     "M032",
+     "PEOPLE"
+    ],
+    [
+     "M033",
+     "HOURS_PER_PERSON_PER_MONTH"
+    ]
+   ],
+   "metrics": [
+    {
+     "metric": {
+      "id": "M032",
+      "evidence_id": "E055",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 2.0,
+      "precision": "exact",
+      "measure": "headcount",
+      "unit": "people",
+      "period_reference": "month-end",
+      "scope": null,
+      "process": "inventory reconciliation",
+      "population": "planners",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Two planners each spend about 16 hours at month-end reconciling the ERP stock figures against the warehouse counts.",
+     "fact_kind": null
+    },
+    {
+     "metric": {
+      "id": "M033",
+      "evidence_id": "E056",
+      "document_id": "D05",
+      "label": "REPORTED",
+      "value": 16.0,
+      "precision": "approximate",
+      "measure": "effort_time",
+      "unit": "hours per person per month",
+      "period_reference": "month-end",
+      "scope": null,
+      "process": "inventory reconciliation",
+      "population": "planners reconciling ERP stock figures against warehouse counts",
+      "denominator": null,
+      "inferred_dimensions": [],
+      "statistic": null
+     },
+     "quote": "Two planners each spend about 16 hours at month-end reconciling the ERP stock figures against the warehouse counts.",
+     "fact_kind": null
+    }
+   ]
+  }
+ }
+}
